@@ -1,0 +1,136 @@
+# Unity Care Clinic Database Project
+
+## 📌 Objectif du Projet
+
+Développer une base de données robuste, normalisée et performante pour supporter l’ensemble des fonctionnalités de gestion hospitalière d’**Unity Care Clinic**. Ce système permettra de centraliser les informations liées aux patients, médecins, départements, admissions, rendez-vous, prescriptions et chambres.
+
+---
+
+## 📚 Contenu du Projet
+
+Ce dépôt contient :
+
+* **Diagramme Entité-Relation (ERD)** : Visualisation complète de la structure de la base de données.
+* **Scripts SQL** : Création de la base, insertion de données, requêtes et exercices avancés.
+* **README.md (ce fichier)** : Documentation explicative.
+
+---
+
+## 🏗️ Architecture de la Base de Données
+
+La base de données inclut les principales entités suivantes :
+
+* **Departments**
+* **Doctors**
+* **Patients**
+* **Admissions**
+* **Rooms**
+* **Appointments**
+* **Medications**
+* **Prescriptions**
+
+Chaque table est normalisée (3NF) et comprend des clés primaires, étrangères et contraintes d'intégrité pour assurer la cohérence des données.
+
+---
+
+## 📝 Exercices SQL Réalisés
+
+20 exercices fondamentaux + 5 exercices bonus incluant :
+
+### 🔹 Opérations CRUD
+
+* Insertion d’un nouveau patient
+* Mise à jour d’un département
+* Suppression de rendez-vous obsolètes
+
+### 🔹 Requêtes SELECT, filtres et tri
+
+* Tri des patients par date de naissance
+* Recherche des admissions sur une plage de dates
+* Récupération des départements
+
+### 🔹 Fonctions d’Agrégation
+
+* COUNT, AVG, SUM, MAX pour analyser l’activité hospitalière
+
+### 🔹 Jointures Simples & Avancées
+
+* Liste des rendez-vous avec médecins & patients
+* Admissions et chambres associées
+* Médicaments prescrits par médecin
+
+### 🔹 Vues & Groupements
+
+* Création d’une vue pour les admissions actives
+* Groupement des patients par sexe
+
+---
+
+## 🔧 Optimisations & Bonnes Pratiques
+
+### Index
+
+Des index sont ajoutés sur :
+
+* `doctor_id`
+* `patient_id`
+* `department_id`
+* Colonnes de recherche fréquente
+
+### Contraintes d’Intégrité
+
+* `UNIQUE (email)` pour les patients
+* Vérifications (`CHECK`) sur les champs de type date, sexe, etc.
+
+### Sécurité
+
+* Séparation des rôles utilisateurs
+* Chiffrement suggéré pour les champs sensibles
+
+---
+
+## 🧪 Maintenance & Tests
+
+* Tests de performance sur des jeux de données volumineux
+* Vérification des transactions, rollbacks et commits
+
+---
+
+## 📅 Modalités Pédagogiques
+
+* **Travail individuel – durée 3 jours**
+* **Présentation orale de 10 minutes**
+* **Challenge pratique d’1h + QCM de 15 min**
+
+### Critères d’évaluation
+
+* Qualité de la conception (ERD)
+* Qualité du SQL (requêtes, normalisation, contraintes)
+* Pertinence des modèles
+* Gestion des transactions
+* Présentation et professionnalisme
+* Score minimum de **70%** au QCM
+
+---
+
+## 📂 Structure du Dépôt
+
+```
+├── README.md
+├── /sql
+│   ├── create_tables.sql
+│   ├── inserts.sql
+│   ├── queries.sql
+│   ├── views.sql
+│   └── advanced_joins.sql
+└── /docs
+    └── ERD.png
+```
+
+---
+
+## 🏁 Conclusion
+
+Ce projet fournit une base solide et évolutive pour une gestion hospitalière complète. Il met en œuvre les meilleures pratiques de modélisation, de structuration SQL, de performance et de sécurité.
+
+N’hésitez pas à contribuer, améliorer ou adapter cette base selon vos besoins ! 🚀
