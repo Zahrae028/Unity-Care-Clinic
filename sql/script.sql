@@ -90,23 +90,3 @@ CREATE TABLE prescriptions (
 
 
 
-
-
-INSERT INTO patients 
-(first_name, last_name, gender, date_of_birth, phone_number)
-VALUES
-('Alex', 'Johnson', 'Male', '1990-07-15', '1234567890');
-
-
-
-SELECT department_name, location FROM departments;
-
-SELECT * FROM patients ORDER BY date_of_birth;
-
-SELECT * FROM patients WHERE gender='Female';
-
-SELECT * FROM doctors LIMIT 3;
-
-SELECT * FROM patients WHERE year(date_of_birth)>2000;
-
-SELECT * FROM doctors WHERE department_id IN (SELECT department_id FROM departments WHERE department_name IN ('Neurologie' , 'Cardiologie'));
